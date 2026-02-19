@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Técnicas de Programação</title>
+
+<style>
+body {
+    margin: 0;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background: linear-gradient(135deg, #1e3c72, #2a5298);
+    color: #333;
+}
+
+header {
+    background: rgba(0,0,0,0.8);
+    color: white;
+    padding: 20px;
+    text-align: center;
+}
+
+nav {
+    text-align: center;
+    background-color: #111;
+    padding: 10px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 0 15px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    color: #00c3ff;
+}
+
+section {
+    background: white;
+    margin: 30px auto;
+    padding: 25px;
+    border-radius: 12px;
+    width: 85%;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.3);
+    transition: 0.3s;
+}
+
+section:hover {
+    transform: scale(1.02);
+}
+
+h2 {
+    border-left: 6px solid #2a5298;
+    padding-left: 10px;
+}
+
+ul li {
+    margin: 8px 0;
+}
+
+pre {
+    background-color: #1e1e1e;
+    color: #00ff88;
+    padding: 15px;
+    border-radius: 8px;
+    overflow-x: auto;
+}
+
+button {
+    background-color: #2a5298;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+button:hover {
+    background-color: #1e3c72;
+}
+
+footer {
+    background-color: #111;
+    color: white;
+    text-align: center;
+    padding: 15px;
+    margin-top: 40px;
+}
+</style>
+
+<script>
+function mostrarMensagem() {
+    alert("A programação é a habilidade que transforma ideias em tecnologia!");
+}
+</script>
+
+</head>
+<body>
+
+<header>
+    <h1>Técnicas de Programação</h1>
+    <p>Conceitos fundamentais para desenvolvimento de software</p>
+</header>
+
+<nav>
+    <a href="#estruturada">Estruturada</a>
+    <a href="#poo">POO</a>
+    <a href="#exemplo">Exemplo C++</a>
+    <a href="#boaspraticas">Boas Práticas</a>
+</nav>
+
+<section id="estruturada">
+    <h2>📌 Programação Estruturada</h2>
+    <p>
+        A programação estruturada organiza o código em blocos lógicos utilizando:
+    </p>
+    <ul>
+        <li>Sequência</li>
+        <li>Decisão (if/else)</li>
+        <li>Repetição (for, while)</li>
+    </ul>
+    <p>
+        Esse modelo facilita a leitura, manutenção e entendimento do código.
+    </p>
+</section>
+
+<section id="poo">
+    <h2>💡 Programação Orientada a Objetos</h2>
+    <p>
+        A POO organiza o sistema em objetos que representam elementos do mundo real.
+        Seus pilares são:
+    </p>
+    <ul>
+        <li><strong>Encapsulamento</strong> – proteção dos dados</li>
+        <li><strong>Herança</strong> – reutilização de código</li>
+        <li><strong>Polimorfismo</strong> – múltiplas formas</li>
+        <li><strong>Abstração</strong> – simplificação do sistema</li>
+    </ul>
+</section>
+
+<section id="exemplo">
+    <h2>💻 Exemplo Prático em C++</h2>
+    <p>Programa que verifica se um número é par ou ímpar:</p>
+
+<pre>
+#include &lt;iostream&gt;
+using namespace std;
+
+int main() {
+    int numero;
+
+    cout << "Digite um número: ";
+    cin >> numero;
+
+    if(numero % 2 == 0) {
+        cout << "Número par!";
+    } else {
+        cout << "Número ímpar!";
+    }
+
+    return 0;
+}
+</pre>
+
+    <button onclick="mostrarMensagem()">Clique para aprender mais</button>
+</section>
+
+<section id="boaspraticas">
+    <h2>🚀 Boas Práticas de Programação</h2>
+    <ul>
+        <li>Utilizar nomes claros e objetivos</li>
+        <li>Organizar o código em funções</li>
+        <li>Evitar repetição desnecessária</li>
+        <li>Comentar partes importantes</li>
+        <li>Manter padrão de identificação</li>
+    </ul>
+</section>
+
+<footer>
+    Desenvolvido por <strong>Cauã Pitaluga da Silva</strong>
+</footer>
+
+</body>
+</html>
